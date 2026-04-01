@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Spark / checkpoints
+checkpoints/
+.sparkStaging/
+metastore_db/
+derby.log
+
+# Logs
+*.log
+logs/
+
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Kafka downloaded source / binaries
+kafka-4.2.0-src/
+
+# Optional temp files
+*.tmp
